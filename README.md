@@ -1,5 +1,7 @@
 # Monitor de Integração MES → ERP
 
+> **Este repositório foi arquivado.** O projeto continua em [portfolio-qa/projetos/monitor-integracao](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/monitor-integracao).
+
 ![Testes](https://github.com/VitraSan/monitor-integracao-qa/actions/workflows/ci.yml/badge.svg)
 
 API REST que recebe os apontamentos de produção enviados pelo MES (sistema de chão de fábrica), mantém uma **fila de integração** e simula o processamento pelo ERP. O foco do repositório é **teste de API**:
